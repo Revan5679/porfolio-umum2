@@ -1,16 +1,11 @@
 <template>
-  <header
-    :class="[
-      'fixed top-0 left-0 w-full z-50 transition-all duration-300 ease-in-out',
-      isScrolled
-        ? 'bg-black/20 backdrop-blur-md shadow-lg'
-        : 'bg-transparent'
-    ]"
-  >
+  <header class="fixed top-0 left-0 w-full z-50 px-4 pt-4 pointer-events-none">
     <div
       :class="[
-        'max-w-7xl mx-auto px-6 flex items-center justify-between transition-all duration-300 ease-in-out',
-        isScrolled ? 'h-16' : 'h-20'
+        'nav-float max-w-7xl mx-auto px-6 flex items-center justify-between rounded-2xl transition-all duration-300 ease-in-out pointer-events-auto',
+        isScrolled
+          ? 'h-14 bg-black/30 backdrop-blur-md shadow-lg'
+          : 'h-16 bg-black/10 backdrop-blur-sm'
       ]"
     >
       <!-- Logo -->
@@ -39,6 +34,11 @@
           href="#skills"
           class="nav-link relative transition-all duration-300 hover:scale-110 hover:text-accent after:content-empty after:absolute after:bottom-0 after:left-1/2 after:w-0 after:h-0.5 after:bg-accent after:transition-all after:duration-300 after:-translate-x-1/2 hover:after:w-full [backface-visibility:hidden]"
           >Skills</a
+        >
+        <a
+          href="#projects"
+          class="nav-link relative transition-all duration-300 hover:scale-110 hover:text-accent after:content-empty after:absolute after:bottom-0 after:left-1/2 after:w-0 after:h-0.5 after:bg-accent after:transition-all after:duration-300 after:-translate-x-1/2 hover:after:w-full [backface-visibility:hidden]"
+          >FP</a
         >
         <a
           href="#contact"
@@ -98,9 +98,9 @@
       id="mobile-menu"
       :class="[
         mobileMenuOpen ? 'flex' : 'hidden',
-        isScrolled ? 'top-16' : 'top-20'
+        isScrolled ? 'top-[72px]' : 'top-20'
       ]"
-      class="absolute left-0 w-full bg-[#0B1120]/95 border-b border-slate-800 p-6 flex-col gap-4 shadow-xl transition-all duration-300"
+      class="absolute left-4 right-4 bg-[#0B1120]/95 backdrop-blur-md border border-white/10 rounded-2xl p-6 flex-col gap-4 shadow-xl transition-all duration-300"
     >
       <a
         href="#hero"
@@ -128,6 +128,13 @@
         class="mobile-link text-slate-300 hover:text-accent py-2 block"
         @click="toggleMobileMenu"
         >Skills</a
+      >
+
+      <a
+        href="#projects"
+        class="mobile-link text-slate-300 hover:text-accent py-2 block"
+        @click="toggleMobileMenu"
+        >FP</a
       >
 
       <a
@@ -162,3 +169,40 @@ onUnmounted(() => {
   window.removeEventListener("scroll", handleScroll);
 });
 </script>
+
+<style scoped>
+/* Hover: thin secondary line sweeps along the floating border */
+.nav-float {
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.nav-float::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-secondary, #f8fafc) 50%,
+    transparent 100%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  background-size: 200% 100%;
+  background-position: 100% 0;
+  opacity: 0;
+  transition:
+    opacity 0.4s ease,
+    background-position 0.8s ease;
+  pointer-events: none;
+}
+.nav-float:hover::after {
+  opacity: 1;
+  background-position: 0 0;
+}
+</style>

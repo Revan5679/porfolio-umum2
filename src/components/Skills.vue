@@ -48,22 +48,17 @@
               :key="skill.name"
               class="space-y-2"
             >
+              <span class="text-slate-200 text-sm font-medium">{{ skill.name }}</span>
               <div
-                class="flex justify-between text-slate-200 text-sm font-medium"
-              >
-                <span>{{ skill.name }}</span>
-                <span>{{ skill.percentage }}%</span>
-              </div>
-              <div
-                class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden"
+                class="w-full h-px bg-white/10 overflow-hidden"
                 role="progressbar"
                 :aria-valuenow="skill.percentage"
                 aria-valuemin="0"
                 aria-valuemax="100"
-                :aria-label="`${skill.name} proficiency: ${skill.percentage}%`"
+                :aria-label="`${skill.name} proficiency`"
               >
                 <div
-                  class="skill-progress h-full bg-accent shadow-[0_0_10px_rgba(56,189,248,0.5)]"
+                  class="skill-progress h-full bg-accent"
                   :style="{ '--progress': `${skill.percentage}%` }"
                 ></div>
               </div>

@@ -6,6 +6,7 @@
       <About />
       <Education />
       <Skills />
+      <Projects />
       <Contact />
     </main>
     <Footer />
@@ -13,20 +14,21 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted, onUnmounted } from 'vue';
+import { defineAsyncComponent, onMounted, onUnmounted } from 'vue';
 import Lenis from 'lenis';
 import Header from './components/Header.vue';
 import Hero from './components/Hero.vue';
 import About from './components/About.vue';
-import Education from './components/Education.vue';
-import Skills from './components/Skills.vue';
-import Contact from './components/Contact.vue';
+// shortcut: below-fold sections lazy-load; switch to static imports if a section becomes LCP-critical
+const Education = defineAsyncComponent(() => import('./components/Education.vue'));
+const Skills = defineAsyncComponent(() => import('./components/Skills.vue'));
+const Projects = defineAsyncComponent(() => import('./components/Projects.vue'));
+const Contact = defineAsyncComponent(() => import('./components/Contact.vue'));
 import Footer from './components/Footer.vue';
 
 // Intersection Observer
 let observer: IntersectionObserver | null = null;
 let lenis: Lenis | null = null;
-let rafId: number | null = null;
 
 const initLenis = () => {
   const isMobile = window.innerWidth < 768;
@@ -40,14 +42,9 @@ const initLenis = () => {
     wheelMultiplier: 1,
     touchMultiplier: isMobile ? 1.5 : 2,
     infinite: false,
+    // Native RAF loop: Lenis self-manages instead of our 24/7 requestAnimationFrame
+    autoRaf: true,
   });
-
-  function raf(time: number) {
-    lenis?.raf(time);
-    rafId = requestAnimationFrame(raf);
-  }
-
-  rafId = requestAnimationFrame(raf);
 
   // Performance & LCP Safety: Pointer events optimization
   let isScrollingFast = false;
@@ -136,9 +133,6 @@ onUnmounted(() => {
   if (observer) {
     observer.disconnect();
   }
-  if (rafId) {
-    cancelAnimationFrame(rafId);
-  }
   if (lenis) {
     lenis.destroy();
   }
@@ -151,5 +145,20 @@ body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+/* Native lazy-render: skip layout/paint for off-screen sections.
+   Reveal classes live in <head>, so they beat any scoped rule on specificity ties. */
+section[id] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* Safety net: sections must stay visible even if the reveal observer never fires */
+#skills .reveal-element,
+#education .reveal-element,
+#projects .reveal-element,
+#contact .reveal-element {
+  opacity: 1 !important;
+  transform: none !important;
 }
 </style>

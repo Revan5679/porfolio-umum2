@@ -119,6 +119,22 @@
 
                 <span class="text-sm text-slate-300">Reading The Book</span>
               </div>
+
+              <div
+                class="flex items-center gap-2 px-4 py-2 bg-white/5 rounded-2xl border border-white/5 group-hover:border-white/10 transition-colors duration-300"
+              >
+                <PenLine class="text-accent" :size="18" />
+
+                <span class="text-sm text-slate-300">Writing Novel</span>
+              </div>
+
+              <div
+                class="flex items-center gap-2 px-4 py-2 bg-white/5 rounded-2xl border border-white/5 group-hover:border-white/10 transition-colors duration-300"
+              >
+                <Palette class="text-accent" :size="18" />
+
+                <span class="text-sm text-slate-300">Drawing</span>
+              </div>
             </div>
           </div>
         </article>
@@ -182,5 +198,7 @@ import {
   Zap,
   Book,
   Film,
+  PenLine,
+  Palette,
 } from "lucide-vue-next";
 </script>

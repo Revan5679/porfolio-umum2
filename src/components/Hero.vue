@@ -116,6 +116,7 @@ const words: string[] = [
   "Frontend Developer",
   "Creative Web Developer",
   "Novelist",
+  "Data Entry",
 ];
 let i = 0;
 let timer: number | undefined;
