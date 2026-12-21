@@ -29,7 +29,7 @@
           ><span class="cursor">|</span>
         </h1>
         <p
-          class="reveal-element initial-reveal-state delay-200 text-slate-400 text-md max-w-lg leading-relaxed"
+          class="reveal-element initial-reveal-state delay-200 text-slate-300 text-md max-w-lg leading-relaxed"
         >
           Creative Frontend Developer and Novelist eager to gain valuable
           experience and personal growth through high-performance, pixel-perfect

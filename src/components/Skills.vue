@@ -17,7 +17,7 @@
         </h2>
         <div class="w-16 h-1 bg-accent mx-auto rounded reveal-element initial-reveal-state"></div>
         <p
-          class="reveal-element initial-reveal-state delay-100 text-slate-400 mt-6 max-w-2xl mx-auto"
+          class="reveal-element initial-reveal-state delay-100 text-slate-300 mt-6 max-w-2xl mx-auto"
         >
           A constantly evolving toolkit designed to build fast, scalable, and
           interactive applications.

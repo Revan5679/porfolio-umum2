@@ -18,7 +18,7 @@
               >Code</span
             >
           </a>
-          <p class="text-slate-400 text-sm max-w-xs leading-relaxed">
+          <p class="text-slate-300 text-sm max-w-xs leading-relaxed">
             Crafting high-performance digital experiences with precision and
             subtle motion.
           </p>
@@ -28,7 +28,7 @@
         <div class="flex justify-center md:justify-end">
           <a
             href="#hero"
-            class="back-to-top group flex items-center gap-3 text-sm font-semibold text-slate-400 hover:text-white transition-all duration-300"
+            class="back-to-top group flex items-center gap-3 text-sm font-semibold text-slate-300 hover:text-white transition-all duration-300"
             aria-label="Scroll back to top of the page"
           >
             <span class="tracking-widest uppercase text-[10px]"
@@ -46,7 +46,7 @@
 
       <!-- Bottom Bar: Copyright -->
       <div class="mt-12 pt-8 border-t border-white/5 text-center">
-        <p class="text-slate-400 text-[13px] tracking-widest uppercase">
+        <p class="text-slate-300 text-[13px] tracking-widest uppercase">
           &copy; {{ new Date().getFullYear() }} RevanDev.
         </p>
       </div>

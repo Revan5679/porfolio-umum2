@@ -14,7 +14,7 @@
           Get In Touch
         </h2>
         <div class="w-16 h-1 bg-accent mx-auto rounded mb-6"></div>
-        <p class="text-slate-400 max-w-2xl mx-auto">
+        <p class="text-slate-300 max-w-2xl mx-auto">
           Have a project in mind or just want to say hi? Feel free to reach out
           through the form or my social media.
         </p>
@@ -25,7 +25,7 @@
         <div class="md:col-span-5 space-y-10 reveal-element initial-reveal-state reveal-left">
           <div>
             <h3 class="text-2xl font-bold text-white mb-6">Let's Talk</h3>
-            <p class="text-slate-400 leading-relaxed">
+            <p class="text-slate-300 leading-relaxed">
               I'm always open to discussing new projects, creative ideas or
               opportunities to be part of your visions.
             </p>
@@ -40,7 +40,7 @@
                 <Mail :size="24" />
               </div>
               <div>
-                <p class="text-sm text-slate-400 font-medium">Email Me</p>
+                <p class="text-sm text-slate-300 font-medium">Email Me</p>
                 <a
                   href="mailto:mohamadazraafi@gmail.com"
                   class="text-white font-semibold text-lg hover:text-accent transition-colors duration-300"
@@ -58,7 +58,7 @@
                 <MapPin :size="24" />
               </div>
               <div>
-                <p class="text-sm text-slate-400 font-medium">Location</p>
+                <p class="text-sm text-slate-300 font-medium">Location</p>
                 <p class="text-white font-semibold text-lg">
                   Blitar, Indonesia
                 </p>
@@ -68,7 +68,7 @@
 
           <div class="pt-6">
             <p
-              class="text-sm text-slate-400 mb-2 font-bold uppercase tracking-[0.2em]"
+              class="text-sm text-slate-300 mb-2 font-bold uppercase tracking-[0.2em]"
             >
               Connect with me
             </p>
@@ -199,7 +199,7 @@
                 <div class="space-y-2 group">
                   <label
                     for="name"
-                    class="text-sm font-medium text-slate-400 ml-1 block transition-all duration-300 group-focus-within:-translate-y-1 group-focus-within:text-accent"
+                    class="text-sm font-medium text-slate-300 ml-1 block transition-all duration-300 group-focus-within:-translate-y-1 group-focus-within:text-accent"
                     >Name</label
                   >
                   <input
@@ -207,14 +207,14 @@
                     type="text"
                     id="name"
                     required
-                    class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-4 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50 focus:bg-white/10 transition-all duration-300 placeholder:text-slate-400 shadow-inner"
+                    class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-4 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50 focus:bg-white/10 transition-all duration-300 placeholder:text-slate-300 shadow-inner"
                     placeholder="Your name"
                   />
                 </div>
                 <div class="space-y-2 group">
                   <label
                     for="email"
-                    class="text-sm font-medium text-slate-400 ml-1 block transition-all duration-300 group-focus-within:-translate-y-1 group-focus-within:text-accent"
+                    class="text-sm font-medium text-slate-300 ml-1 block transition-all duration-300 group-focus-within:-translate-y-1 group-focus-within:text-accent"
                     >Email</label
                   >
                   <input
@@ -222,7 +222,7 @@
                     type="email"
                     id="email"
                     required
-                    class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-4 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50 focus:bg-white/10 transition-all duration-300 placeholder:text-slate-400 shadow-inner"
+                    class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-4 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50 focus:bg-white/10 transition-all duration-300 placeholder:text-slate-300 shadow-inner"
                     placeholder="your@email.com"
                   />
                 </div>
@@ -230,7 +230,7 @@
               <div class="space-y-2 group">
                 <label
                   for="message"
-                  class="text-sm font-medium text-slate-400 ml-1 block transition-all duration-300 group-focus-within:-translate-y-1 group-focus-within:text-accent"
+                  class="text-sm font-medium text-slate-300 ml-1 block transition-all duration-300 group-focus-within:-translate-y-1 group-focus-within:text-accent"
                   >Message</label
                 >
                 <textarea
@@ -238,7 +238,7 @@
                   id="message"
                   rows="5"
                   required
-                  class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-4 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50 focus:bg-white/10 transition-all duration-300 placeholder:text-slate-400 resize-none shadow-inner"
+                  class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-4 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50 focus:bg-white/10 transition-all duration-300 placeholder:text-slate-300 resize-none shadow-inner"
                   placeholder="Tell me about your project..."
                 ></textarea>
               </div>

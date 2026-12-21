@@ -58,7 +58,7 @@
               <p class="text-slate-300 font-medium mb-4">
                 The beginning of my school journey
               </p>
-              <p class="text-slate-400 text-sm leading-relaxed">2012 - 2018</p>
+              <p class="text-slate-300 text-sm leading-relaxed">2012 - 2018</p>
             </article>
           </div>
         </div>
@@ -82,7 +82,7 @@
               <p class="text-slate-300 font-medium mb-4">
                 Advanced school to Junior High School
               </p>
-              <p class="text-slate-400 text-sm leading-relaxed">
+              <p class="text-slate-300 text-sm leading-relaxed">
                 Here begins the introduction of material and a very broad
                 friendship environment.
               </p>
@@ -133,7 +133,7 @@
               <p class="text-slate-300 font-medium mb-4">
                 Advanced to Senior High School
               </p>
-              <p class="text-slate-400 text-sm leading-relaxed">
+              <p class="text-slate-300 text-sm leading-relaxed">
                 Here I only go to school for 2 years, because it is not
                 compatible with the school environment.
               </p>
@@ -158,7 +158,7 @@
                 Microsoft Office Course
               </h3>
               <p class="text-slate-300 font-medium mb-4">Advanced to course</p>
-              <p class="text-slate-400 text-sm leading-relaxed">
+              <p class="text-slate-300 text-sm leading-relaxed">
                 Here I took a Microsoft Office course for 1 month, and studied
                 things like Word, Excel, PPT.
               </p>
@@ -209,7 +209,7 @@
               <p class="text-slate-300 font-medium mb-4">
                 Advanced to University
               </p>
-              <p class="text-slate-400 text-sm leading-relaxed">
+              <p class="text-slate-300 text-sm leading-relaxed">
                 I studied here and majored in Information Systems, from 2024
                 until now.
               </p>

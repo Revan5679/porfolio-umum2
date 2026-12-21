@@ -21,7 +21,7 @@
           student.
         </p>
 
-        <p class="reveal-element initial-reveal-state delay-300 text-slate-400 leading-relaxed">
+        <p class="reveal-element initial-reveal-state delay-300 text-slate-300 leading-relaxed">
           it also comes with its challenges, such as inconsistent income and the
           uncertainty of project availability. As much as I enjoy exploring my
           passion for writing, I am now seeking a more stable, permanent
@@ -156,7 +156,7 @@
 
             <h3 class="text-lg font-bold text-white mb-1">Current Focus</h3>
 
-            <p class="text-sm text-slate-400 leading-tight">
+            <p class="text-sm text-slate-300 leading-tight">
               Exploring the meaning of real life
             </p>
           </div>
@@ -179,7 +179,7 @@
 
             <h3 class="text-lg font-bold text-white mb-1">Fun Fact</h3>
 
-            <p class="text-sm text-slate-400 leading-tight">100% curiosity</p>
+            <p class="text-sm text-slate-300 leading-tight">100% curiosity</p>
           </div>
         </article>
       </div>

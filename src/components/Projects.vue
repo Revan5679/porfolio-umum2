@@ -9,7 +9,7 @@
         </h2>
         <div class="w-16 h-1 bg-accent mx-auto rounded reveal-element initial-reveal-state"></div>
         <p
-          class="reveal-element initial-reveal-state delay-100 text-slate-400 mt-6 max-w-2xl mx-auto"
+          class="reveal-element initial-reveal-state delay-100 text-slate-300 mt-6 max-w-2xl mx-auto"
         >
           Selected work — screenshots, case studies, and what I shipped.
         </p>
@@ -36,7 +36,7 @@
             >
               <!-- Placeholder shown until the real image loads (or if src is missing) -->
               <span
-                class="absolute inset-0 flex items-center justify-center text-slate-600 text-sm select-none"
+                class="absolute inset-0 flex items-center justify-center text-slate-500 text-sm select-none"
                 >Project screenshot</span
               >
               <img
@@ -48,7 +48,7 @@
                 @error="($event.target as HTMLImageElement).style.display = 'none'"
               />
             </div>
-            <figcaption class="text-xs text-slate-500 leading-relaxed mt-2 w-72">
+            <figcaption class="text-xs text-slate-400 leading-relaxed mt-2 w-72">
               {{ img.caption }}
             </figcaption>
           </figure>
